@@ -118,13 +118,4 @@ The application uses the webcam to recognize hand gestures. The application code
 
 Camera access is requested by the browser and requires user permission.
 
-##  Project Status
-
-**Functional prototype — tested locally by the developer.**
-
-The experience may vary depending on the browser, camera, lighting, internet connection, and device performance.
-
-##  Author
-
-Developed as a hands-on exploration of computer vision, interactive graphics, and gesture-controlled browser experiences.
 
